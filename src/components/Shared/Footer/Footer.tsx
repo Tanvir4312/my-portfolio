@@ -3,7 +3,7 @@ import { FaFacebookF, FaTwitter, FaInstagram, FaLinkedinIn, FaGithub } from "rea
 
 const Footer = () => {
     return (
-        // ব্যাকগ্রাউন্ডে হালকা গ্রেডিয়েন্ট এবং উপরে একটি বর্ডার যোগ করা হয়েছে
+        // footer with social media icons and links and copyright information in the bottom 
         <footer className="relative bg-gradient-to-b from-[#0d121f] to-[#030712] pt-16 pb-8 px-6 border-t border-white/5">
             <div className="max-w-7xl mx-auto">
 
@@ -12,7 +12,7 @@ const Footer = () => {
 
                     {/* Brand / Logo Section */}
                     <div className="text-2xl md:text-3xl font-bold tracking-tight">
-                        <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">MERN</span>
+                        <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">FULL</span>
                         <span className="text-slate-200 ml-2">Stack Developer</span>
                     </div>
 

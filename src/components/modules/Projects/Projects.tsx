@@ -8,7 +8,7 @@ import { projects } from "@/data/projects";
 
 const Projects = () => {
     return (
-        <section className="bg-slate-950 text-white py-20 px-6 md:px-12">
+        <section className="bg-slate-950 text-white py-28 px-6 md:px-12">
             <div className="max-w-7xl mx-auto">
 
                 {/* Section Header */}
@@ -28,7 +28,7 @@ const Projects = () => {
                             whileInView={{ opacity: 1, y: 0 }}
                             transition={{ duration: 0.5, delay: index * 0.1 }}
                             viewport={{ once: false, amount: 0.2 }}
-                            // কার্ডের উচ্চতা সমান রাখার জন্য flex-col এবং h-full
+                            // for making card height equal flex-col and h-full
                             className="group relative flex flex-col h-full min-h-[580px] bg-[#0d121f] rounded-3xl border border-white/10 overflow-hidden hover:border-blue-500/50 transition-all duration-500 shadow-2xl"
                         >
                             {/* Image Container */}
@@ -61,14 +61,14 @@ const Projects = () => {
                                     ))}
                                 </div>
 
-                                {/* Buttons Container - তিনটি বাটন এক লাইনে */}
+                                {/* Buttons Container - three buttons in a row */}
                                 <div className="grid grid-cols-3 gap-3 pt-4 border-t border-white/5">
                                     {/* GitHub Button */}
                                     <a href={project.github} target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-1.5 px-3 py-2 bg-white/5 hover:bg-white/10 rounded-xl text-xs font-medium transition-all border border-white/10">
                                         GitHub ↗
                                     </a>
 
-                                    {/* View Details Button - এটি নতুন যোগ করা হয়েছে */}
+                                    {/* View Details Button - added dynamically from project details page */}
                                     <Link href={`/projects/details/${project.id}`} className="flex items-center justify-center gap-1.5 px-3 py-2 bg-blue-600 hover:bg-blue-700 rounded-xl text-xs font-semibold text-white transition-all shadow-md">
                                         Details →
                                     </Link>

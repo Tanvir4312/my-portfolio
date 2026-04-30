@@ -62,7 +62,7 @@ const Education = () => {
                                 ease: "easeOut",
                                 delay: 0.1
                             }}
-                            // 'once: false' নিশ্চিত করে যে এটি বারবার এনিমেট হবে
+                            // 'once: false' always animate when scrolled 
                             viewport={{ once: false, amount: 0.3 }}
                             className="relative group p-8 md:p-10 rounded-3xl bg-white/5 border border-white/10 hover:border-blue-500/50 transition-all duration-500 shadow-2xl overflow-hidden"
                         >

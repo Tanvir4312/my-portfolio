@@ -25,7 +25,7 @@ const ProjectDetailsPage = () => {
         <div className="bg-slate-950 text-white selection:bg-blue-500/30">
             <Navbar />
 
-            <main className="min-h-screen pt-24 pb-20 px-6 md:px-12">
+            <main className="min-h-screen pt-32 pb-20 px-6 md:px-12">
                 <div className="max-w-5xl mx-auto space-y-12">
 
                     {/* Header */}

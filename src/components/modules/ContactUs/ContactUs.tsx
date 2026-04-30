@@ -35,7 +35,7 @@ const Contact = () => {
         form.reset();
     }
     return (
-        <section className="bg-slate-950 text-white py-16 md:py-24 px-6">
+        <section className="bg-slate-950 text-white py-24 md:py-28 px-6">
             <div className="max-w-7xl mx-auto">
 
                 {/* Section Header */}
